@@ -57,9 +57,21 @@ input,textarea,select{font-size:16px;min-width:0}
 .section-title,h2{font-size:23px}.toast{left:10px;right:10px;bottom:10px}
 }
 
+
+#suggestHint{white-space:normal!important;overflow-wrap:anywhere;min-width:0;max-width:100%;text-align:center;justify-content:center}
+#loginBtn{flex-shrink:0}
+@media(max-width:850px){
+header .head{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;width:100%}
+header .head .brand{width:100%}
+header .head>div:last-child{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:8px!important;width:100%}
+#suggestHint{grid-column:1/-1;grid-row:2;width:100%;font-size:13px!important}
+#loginBtn{grid-column:2;grid-row:1;min-width:90px}
+#who{grid-column:1;grid-row:1;overflow-wrap:anywhere}
+.cover h2{font-size:clamp(26px,8vw,44px);overflow-wrap:anywhere}
+}
 </style>
 </head><body>
-<header><div class="head"><div class="brand"><small>PODCAST · TUPBI</small><h1>Vozes Ancestrais</h1><div style="color:#ead7a9;font:italic 14px Georgia,serif;margin-top:3px">“Quando a ancestralidade fala, o espírito reconhece o caminho.”</div></div><div style="display:flex;align-items:center;gap:12px"><a href="#sugestao-publica" id="suggestHint" style="display:inline-block;background:#f3dfad;color:#173b2d;border:2px solid #c8a45d;border-radius:9px;padding:9px 13px;font-size:14px;font-weight:800;white-space:nowrap;text-decoration:none">↓ Deixe uma Sugestão logo abaixo do Calendário</a><span id="who" style="display:none"></span><button class="btn gold" id="loginBtn">Login</button></div></div></header>
+<header><div class="head"><div class="brand"><small>PODCAST · TUPBI</small><h1>Vozes Ancestrais</h1><div style="color:#ead7a9;font:italic 14px Georgia,serif;margin-top:3px">“Quando a ancestralidade fala, o espírito reconhece o caminho.”</div></div><div style="display:flex;align-items:center;gap:12px"><a href="#sugestao-publica" id="suggestHint" class="suggest-hint" style="display:inline-block;background:#f3dfad;color:#173b2d;border:2px solid #c8a45d;border-radius:9px;padding:9px 13px;font-size:14px;font-weight:800;white-space:normal;text-decoration:none">↓ Deixe uma Sugestão logo abaixo do Calendário</a><span id="who" style="display:none"></span><button class="btn gold" id="loginBtn">Login</button></div></div></header>
 
 <section class="public" id="public">
 <div class="cover"><div><h2>Vozes Ancestrais</h2><p>Calendário público, próximos episódios e publicações do canal oficial.</p></div></div>
